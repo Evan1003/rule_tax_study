@@ -1,0 +1,34 @@
+R5: 800 trials in blocks ['A', 'C', 'D', 'F'], 0 done, 800 to run
+  R5 25/800  last: A|Mbpp/235|n0|none|en out=522 reason=297 8.2s
+  R5 50/800  last: A|Mbpp/780|n0|none|en out=348 reason=134 6.41s
+  R5 75/800  last: A|Mbpp/260|n0|none|en out=663 reason=276 8.57s
+  R5 100/800  last: A|Mbpp/17|n0|none|en out=59 reason=0 4.51s
+  R5 125/800  last: C|Mbpp/162|n4|mix|en out=153 reason=0 5.75s
+  R5 150/800  last: C|Mbpp/271|n4|mix|en out=196 reason=0 6.14s
+  R5 175/800  last: C|Mbpp/798|n8|mix|en out=187 reason=0 5.68s
+  R5 200/800  last: C|Mbpp/749|n15|mix|en out=327 reason=178 7.13s
+  R5 225/800  last: C|Mbpp/286|n2|mix|en out=534 reason=0 8.26s
+  R5 250/800  last: C|Mbpp/455|n4|mix|en out=76 reason=0 5.26s
+  R5 275/800  last: C|Mbpp/797|n2|mix|en out=190 reason=0 6.38s
+  R5 300/800  last: C|Mbpp/598|n2|mix|en out=341 reason=0 6.72s
+  R5 325/800  last: C|Mbpp/568|n2|mix|en out=285 reason=0 7.35s
+  R5 350/800  last: C|Mbpp/445|n4|mix|en out=267 reason=0 7.81s
+  R5 375/800  last: C|Mbpp/585|n8|mix|en out=192 reason=0 6.08s
+  R5 400/800  last: C|Mbpp/129|n2|mix|en out=370 reason=0 6.94s
+  R5 425/800  last: C|Mbpp/398|n4|mix|en out=193 reason=102 5.62s
+  R5 450/800  last: C|Mbpp/759|n15|mix|en out=1315 reason=653 12.57s
+  R5 475/800  last: C|Mbpp/589|n8|mix|en out=204 reason=0 6.0s
+  R5 500/800  last: C|Mbpp/17|n15|mix|en out=683 reason=263 8.24s
+  R5 525/800  last: D|Mbpp/605|n30|mix|en out=1126 reason=682 11.68s
+  R5 550/800  last: D|Mbpp/780|n30|mix|en out=1187 reason=500 11.34s
+  R5 575/800  last: D|Mbpp/260|n30|mix|en out=980 reason=522 10.39s
+  R5 600/800  last: D|Mbpp/172|n30|mix|en out=1098 reason=524 10.68s
+  R5 625/800  last: F|Mbpp/271|n15|irr|en out=108 reason=0 4.96s
+  R5 650/800  last: F|Mbpp/749|n30|irr|en out=164 reason=0 4.83s
+  R5 675/800  last: F|Mbpp/455|n15|irr|en out=98 reason=0 5.59s
+  R5 700/800  last: F|Mbpp/780|n30|irr|en out=312 reason=128 6.19s
+  R5 725/800  last: F|Mbpp/445|n15|irr|en out=219 reason=0 5.86s
+  R5 750/800  last: F|Mbpp/129|n15|irr|en out=366 reason=0 5.98s
+  R5 775/800  last: F|Mbpp/450|n15|irr|en out=118 reason=0 4.63s
+  R5 800/800  last: F|Mbpp/17|n30|irr|en out=59 reason=0 4.27s
+R5 DONE

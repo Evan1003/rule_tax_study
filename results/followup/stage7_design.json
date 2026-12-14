@@ -1,0 +1,21 @@
+{
+ "wording": {
+  "M4": {
+   "neg": null,
+   "trig": "The module must be self-contained: use only built-in functions and types.",
+   "clean": "The module must be self-contained: use only built-in functions."
+  },
+  "M15": {
+   "neg": null,
+   "trig": "Handle every error and edge case with explicit `if` checks only.",
+   "clean": "Handle every edge case with explicit `if` checks only."
+  }
+ },
+ "rq_bases": 1800,
+ "rq_tool_calls": 1704,
+ "dose_k_new": [
+  2,
+  6,
+  10
+ ]
+}

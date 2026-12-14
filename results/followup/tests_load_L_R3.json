@@ -1,0 +1,113 @@
+{
+ "R3": {
+  "per_target": [
+   {
+    "target": "S5",
+    "high": "M4",
+    "neutral": "M1",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S6",
+    "high": "M4",
+    "neutral": "M2",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 0.91,
+    "comply_neutral": 0.98,
+    "neutral_only": 9,
+    "high_only": 2,
+    "mcnemar_p": 0.0654296875
+   },
+   {
+    "target": "S12",
+    "high": "M10",
+    "neutral": "S7",
+    "V_high": 0.615,
+    "n": 100,
+    "comply_high": 0.54,
+    "comply_neutral": 0.53,
+    "neutral_only": 24,
+    "high_only": 25,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S3",
+    "high": "S12",
+    "neutral": "M4",
+    "V_high": 0.49,
+    "n": 100,
+    "comply_high": 0.87,
+    "comply_neutral": 0.86,
+    "neutral_only": 12,
+    "high_only": 13,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M2",
+    "high": "M3",
+    "neutral": "M14",
+    "V_high": 0.395,
+    "n": 100,
+    "comply_high": 0.91,
+    "comply_neutral": 0.9,
+    "neutral_only": 4,
+    "high_only": 5,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S4",
+    "high": "M10",
+    "neutral": "M2",
+    "V_high": 0.335,
+    "n": 100,
+    "comply_high": 0.82,
+    "comply_neutral": 0.98,
+    "neutral_only": 16,
+    "high_only": 0,
+    "mcnemar_p": 3.0517578125e-05
+   },
+   {
+    "target": "M4",
+    "high": "S5",
+    "neutral": "M14",
+    "V_high": 0.325,
+    "n": 100,
+    "comply_high": 0.4,
+    "comply_neutral": 0.98,
+    "neutral_only": 58,
+    "high_only": 0,
+    "mcnemar_p": 6.938893903907228e-18
+   },
+   {
+    "target": "M7",
+    "high": "S8",
+    "neutral": "M10",
+    "V_high": 0.24,
+    "n": 61,
+    "comply_high": 0.7704918032786885,
+    "comply_neutral": 0.7213114754098361,
+    "neutral_only": 6,
+    "high_only": 9,
+    "mcnemar_p": 0.6072387695312499
+   }
+  ],
+  "pooled_OR_comply_high_vs_neutral": 0.47153189642295223,
+  "p_one_sided": 3.0110771376268275e-08,
+  "comply_high": 0.7775614754098361,
+  "comply_neutral": 0.8689139344262296
+ },
+ "holm": [
+  {
+   "regime": "R3",
+   "p": 3.0110771376268275e-08,
+   "p_holm": 3.0110771376268275e-08
+  }
+ ]
+}

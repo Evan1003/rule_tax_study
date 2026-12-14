@@ -1,0 +1,32 @@
+# secrets (keep your .env in the parent folder; never commit it)
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# LaTeX build products
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.synctex.gz
+
+# large file: the repository ships data/tasks_he.pkl.xz instead (GitHub's limit is 100 MB per file)
+data/tasks_he.pkl
+
+# backups made before data fixes (each fix is described in the change log of docs/research_design.md)
+*.bak
+*.preM8fix
+*.precrashfix
+*.predup
+
+# LaTeX build products (more)
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.xdv

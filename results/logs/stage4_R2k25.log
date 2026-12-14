@@ -1,0 +1,23 @@
+start 2026-12-06T08:58:12+08:00
+R2: 400 trials in blocks ['LD'], 7100 done, 400 to run
+  R2 25/400  last: LD|Mbpp/271|M2|k25|neutral out=343 reason=2560 26.2s
+  R2 50/400  last: LD|Mbpp/605|M2|k25|neutral out=394 reason=2304 14.86s
+  R2 75/400  last: LD|Mbpp/455|M2|k25|neutral out=383 reason=2496 18.31s
+  R2 100/400  last: LD|Mbpp/780|M2|k25|neutral out=464 reason=2560 17.7s
+  R2 125/400  last: LD|Mbpp/445|M2|k25|high out=519 reason=1984 14.95s
+  R2 150/400  last: LD|Mbpp/260|M2|k25|high out=591 reason=3008 31.24s
+  R2 175/400  last: LD|Mbpp/450|M2|k25|high out=395 reason=1472 16.7s
+  R2 200/400  last: LD|Mbpp/17|M2|k25|neutral out=340 reason=2560 18.38s
+  R2 225/400  last: LD|Mbpp/271|M4|k25|high out=405 reason=2816 22.66s
+  R2 250/400  last: LD|Mbpp/749|M4|k25|high out=468 reason=2432 24.3s
+  R2 275/400  last: LD|Mbpp/455|M4|k25|high out=437 reason=1856 20.4s
+  R2 300/400  last: LD|Mbpp/780|M4|k25|high out=283 reason=2560 22.66s
+  R2 325/400  last: LD|Mbpp/445|M4|k25|high out=525 reason=3584 25.57s
+  R2 350/400  last: LD|Mbpp/260|M4|k25|high out=595 reason=4032 29.46s
+  R2 375/400  last: LD|Mbpp/450|M4|k25|neutral out=430 reason=2176 17.66s
+  R2 400/400  last: LD|Mbpp/172|M4|k25|high out=449 reason=4416 38.99s
+R2 DONE
+[score] 2026-12-06T09:34:45+08:00
+R2: 7500 raw, 7100 scored, 400 to score
+R2: 8 parallel timeouts re-checked serially, 2 passed the limit when run alone
+E DONE 2026-12-06T09:45:03+08:00

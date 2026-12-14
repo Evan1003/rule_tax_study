@@ -1,0 +1,4 @@
+R1: 8200 raw, 6200 scored, 2000 to score
+<unknown>:2: SyntaxWarning: invalid escape sequence '\ '
+<unknown>:39: SyntaxWarning: invalid escape sequence '\,'
+R1: 22 parallel timeouts re-checked serially, 2 passed the limit when run alone

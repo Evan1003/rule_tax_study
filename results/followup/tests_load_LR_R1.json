@@ -1,0 +1,113 @@
+{
+ "R1": {
+  "per_target": [
+   {
+    "target": "S5",
+    "high": "M4",
+    "neutral": "M1",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S6",
+    "high": "M4",
+    "neutral": "M2",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S12",
+    "high": "M10",
+    "neutral": "S7",
+    "V_high": 0.615,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 0.99,
+    "neutral_only": 0,
+    "high_only": 1,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S3",
+    "high": "S12",
+    "neutral": "M4",
+    "V_high": 0.49,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 0.99,
+    "neutral_only": 0,
+    "high_only": 1,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M2",
+    "high": "M3",
+    "neutral": "M14",
+    "V_high": 0.395,
+    "n": 100,
+    "comply_high": 0.65,
+    "comply_neutral": 0.89,
+    "neutral_only": 27,
+    "high_only": 3,
+    "mcnemar_p": 8.430331945419312e-06
+   },
+   {
+    "target": "S4",
+    "high": "M10",
+    "neutral": "M2",
+    "V_high": 0.335,
+    "n": 100,
+    "comply_high": 0.99,
+    "comply_neutral": 1.0,
+    "neutral_only": 1,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M4",
+    "high": "S5",
+    "neutral": "M14",
+    "V_high": 0.325,
+    "n": 100,
+    "comply_high": 0.82,
+    "comply_neutral": 0.99,
+    "neutral_only": 18,
+    "high_only": 1,
+    "mcnemar_p": 7.62939453125e-05
+   },
+   {
+    "target": "M7",
+    "high": "S8",
+    "neutral": "M10",
+    "V_high": 0.24,
+    "n": 96,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   }
+  ],
+  "pooled_OR_comply_high_vs_neutral": 0.2544735770733693,
+  "p_one_sided": 2.49571742383381e-07,
+  "comply_high": 0.9325,
+  "comply_neutral": 0.9824999999999999
+ },
+ "holm": [
+  {
+   "regime": "R1",
+   "p": 2.49571742383381e-07,
+   "p_holm": 2.49571742383381e-07
+  }
+ ]
+}

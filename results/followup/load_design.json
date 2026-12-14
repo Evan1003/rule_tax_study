@@ -1,0 +1,180 @@
+[
+ {
+  "target": "S5",
+  "high": "M4",
+  "V_high": 0.71,
+  "neutral": "M1",
+  "V_neutral": 0.01,
+  "background_pool": [
+   "M2",
+   "M13",
+   "S1",
+   "S11",
+   "M10",
+   "M14",
+   "M6",
+   "S13",
+   "S2",
+   "S15",
+   "M5",
+   "S10",
+   "S8"
+  ]
+ },
+ {
+  "target": "S6",
+  "high": "M4",
+  "V_high": 0.71,
+  "neutral": "M2",
+  "V_neutral": 0.0,
+  "background_pool": [
+   "M1",
+   "M13",
+   "M14",
+   "S1",
+   "S11",
+   "M10",
+   "M6",
+   "S13",
+   "S2",
+   "S15",
+   "M5",
+   "S10",
+   "S8"
+  ]
+ },
+ {
+  "target": "S12",
+  "high": "M10",
+  "V_high": 0.615,
+  "neutral": "S7",
+  "V_neutral": 0.005,
+  "background_pool": [
+   "S2",
+   "S13",
+   "M1",
+   "S14",
+   "M12",
+   "S11",
+   "M2",
+   "M15",
+   "M13",
+   "S1",
+   "M14",
+   "S4",
+   "S15"
+  ]
+ },
+ {
+  "target": "S3",
+  "high": "S12",
+  "V_high": 0.49,
+  "neutral": "M4",
+  "V_neutral": 0.02,
+  "background_pool": [
+   "S1",
+   "S6",
+   "S7",
+   "S8",
+   "S10",
+   "S11",
+   "S13",
+   "S14",
+   "M1",
+   "M2",
+   "M5",
+   "M6",
+   "M11",
+   "M13"
+  ]
+ },
+ {
+  "target": "M2",
+  "high": "M3",
+  "V_high": 0.395,
+  "neutral": "M14",
+  "V_neutral": -0.005,
+  "background_pool": [
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S9",
+   "S15",
+   "M1",
+   "M7",
+   "M11",
+   "M13",
+   "M15"
+  ]
+ },
+ {
+  "target": "S4",
+  "high": "M10",
+  "V_high": 0.335,
+  "neutral": "M2",
+  "V_neutral": 0.015,
+  "background_pool": [
+   "S10",
+   "S15",
+   "M3",
+   "M13",
+   "M1",
+   "M14",
+   "S7",
+   "S9",
+   "M5",
+   "S1",
+   "S2",
+   "S13",
+   "S11"
+  ]
+ },
+ {
+  "target": "M4",
+  "high": "S5",
+  "V_high": 0.325,
+  "neutral": "M14",
+  "V_neutral": 0.015,
+  "background_pool": [
+   "M7",
+   "M2",
+   "M1",
+   "S11",
+   "M10",
+   "M6",
+   "M9",
+   "M13",
+   "S15",
+   "S1",
+   "S9",
+   "S13",
+   "S7"
+  ]
+ },
+ {
+  "target": "M7",
+  "high": "S8",
+  "V_high": 0.24,
+  "neutral": "M10",
+  "V_neutral": -0.0045,
+  "background_pool": [
+   "S4",
+   "S9",
+   "S7",
+   "M1",
+   "S12",
+   "S14",
+   "M4",
+   "S1",
+   "S13",
+   "M5",
+   "S10",
+   "M11",
+   "S11"
+  ]
+ }
+]

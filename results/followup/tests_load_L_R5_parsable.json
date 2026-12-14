@@ -1,0 +1,113 @@
+{
+ "R5": {
+  "per_target": [
+   {
+    "target": "S5",
+    "high": "M4",
+    "neutral": "M1",
+    "V_high": 0.71,
+    "n": 99,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S6",
+    "high": "M4",
+    "neutral": "M2",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S12",
+    "high": "M10",
+    "neutral": "S7",
+    "V_high": 0.615,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S3",
+    "high": "S12",
+    "neutral": "M4",
+    "V_high": 0.49,
+    "n": 99,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M2",
+    "high": "M3",
+    "neutral": "M14",
+    "V_high": 0.395,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S4",
+    "high": "M10",
+    "neutral": "M2",
+    "V_high": 0.335,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M4",
+    "high": "S5",
+    "neutral": "M14",
+    "V_high": 0.325,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M7",
+    "high": "S8",
+    "neutral": "M10",
+    "V_high": 0.24,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   }
+  ],
+  "pooled_OR_comply_high_vs_neutral": 1.0,
+  "p_one_sided": 0.5,
+  "comply_high": 1.0,
+  "comply_neutral": 1.0
+ },
+ "holm": [
+  {
+   "regime": "R5",
+   "p": 0.5,
+   "p_holm": 0.5
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+R2: 600 trials in blocks ['U'], 2900 done, 600 to run
+  R2 25/600  last: U|Mbpp/605|S3 out=197 reason=448 7.07s
+  R2 50/600  last: U|Mbpp/780|S3 out=397 reason=704 13.27s
+  R2 75/600  last: U|Mbpp/604|S3 out=297 reason=320 8.93s
+  R2 100/600  last: U|Mbpp/635|S3 out=529 reason=576 12.69s
+  R2 125/600  last: U|Mbpp/605|S4 out=222 reason=512 7.23s
+  R2 150/600  last: U|Mbpp/780|S4 out=373 reason=640 14.29s
+  R2 175/600  last: U|Mbpp/166|S4 out=356 reason=448 9.15s
+  R2 200/600  last: U|Mbpp/764|S5 out=101 reason=320 5.63s
+  R2 225/600  last: U|Mbpp/605|S5 out=169 reason=320 4.37s
+  R2 250/600  last: U|Mbpp/598|S5 out=365 reason=512 9.1s
+  R2 275/600  last: U|Mbpp/166|S5 out=248 reason=448 7.98s
+  R2 300/600  last: U|Mbpp/635|S5 out=474 reason=640 17.15s
+  R2 325/600  last: U|Mbpp/79|S6 out=97 reason=448 6.95s
+  R2 350/600  last: U|Mbpp/780|S6 out=405 reason=896 12.29s
+  R2 375/600  last: U|Mbpp/129|S6 out=522 reason=896 14.82s
+  R2 400/600  last: U|Mbpp/764|S12 out=88 reason=448 4.71s
+  R2 425/600  last: U|Mbpp/235|S12 out=244 reason=1152 17.48s
+  R2 450/600  last: U|Mbpp/598|S12 out=333 reason=704 8.1s
+  R2 475/600  last: U|Mbpp/604|S12 out=168 reason=384 7.98s
+  R2 500/600  last: U|Mbpp/127|M4 out=99 reason=320 6.7s
+  R2 525/600  last: U|Mbpp/605|M4 out=166 reason=512 8.06s
+  R2 550/600  last: U|Mbpp/780|M4 out=397 reason=640 9.8s
+  R2 575/600  last: U|Mbpp/604|M4 out=82 reason=448 8.1s
+  R2 600/600  last: U|Mbpp/635|M4 out=443 reason=768 11.39s
+R2 DONE

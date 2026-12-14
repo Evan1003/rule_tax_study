@@ -1,0 +1,622 @@
+{
+ "R1": {
+  "blocks": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "L",
+   "LD",
+   "LD2",
+   "LE",
+   "LF",
+   "LF2",
+   "LG",
+   "LH",
+   "LS",
+   "LW",
+   "LX",
+   "P",
+   "RV",
+   "U"
+  ],
+  "designed": 26889,
+  "raw_ok": 26889,
+  "raw_error_rows": 0,
+  "raw_ok_duplicates": 0,
+  "missing_raw": 0,
+  "raw_not_designed": 0,
+  "scored": 26889,
+  "scored_duplicates": 0,
+  "missing_scored": 0,
+  "scored_without_raw": 0,
+  "empty_reply": 0,
+  "no_code_fence": 0,
+  "finish_reasons": {
+   "stop": 26889
+  },
+  "model_versions": {
+   "gpt-5-mini-2025-08-07": 26889
+  },
+  "crash_signature": 0,
+  "per_block": {
+   "A": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.0,
+    "pass": 0.76
+   },
+   "B": {
+    "n": 900,
+    "unparsable": 0.0,
+    "timeout": 0.01,
+    "dyn_undeterminable": 0.013,
+    "pass": 0.738
+   },
+   "C": {
+    "n": 1200,
+    "unparsable": 0.001,
+    "timeout": 0.014,
+    "dyn_undeterminable": 0.018,
+    "pass": 0.721
+   },
+   "D": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.06,
+    "dyn_undeterminable": 0.06,
+    "pass": 0.67
+   },
+   "E": {
+    "n": 300,
+    "unparsable": 0.0,
+    "timeout": 0.017,
+    "dyn_undeterminable": 0.017,
+    "pass": 0.727
+   },
+   "F": {
+    "n": 200,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.0,
+    "pass": 0.695
+   },
+   "G": {
+    "n": 200,
+    "unparsable": 0.0,
+    "timeout": 0.02,
+    "dyn_undeterminable": 0.025,
+    "pass": 0.715
+   },
+   "H": {
+    "n": 200,
+    "unparsable": 0.0,
+    "timeout": 0.025,
+    "dyn_undeterminable": 0.025,
+    "pass": 0.685
+   },
+   "L": {
+    "n": 1600,
+    "unparsable": 0.002,
+    "timeout": 0.016,
+    "dyn_undeterminable": 0.018,
+    "pass": 0.712
+   },
+   "LD": {
+    "n": 1600,
+    "unparsable": 0.0,
+    "timeout": 0.017,
+    "dyn_undeterminable": 0.019,
+    "pass": 0.713
+   },
+   "LD2": {
+    "n": 1200,
+    "unparsable": 0.001,
+    "timeout": 0.016,
+    "dyn_undeterminable": 0.019,
+    "pass": 0.728
+   },
+   "LE": {
+    "n": 1600,
+    "unparsable": 0.001,
+    "timeout": 0.011,
+    "dyn_undeterminable": 0.012,
+    "pass": 0.86
+   },
+   "LF": {
+    "n": 2300,
+    "unparsable": 0.001,
+    "timeout": 0.022,
+    "dyn_undeterminable": 0.024,
+    "pass": 0.704
+   },
+   "LF2": {
+    "n": 800,
+    "unparsable": 0.0,
+    "timeout": 0.019,
+    "dyn_undeterminable": 0.025,
+    "pass": 0.711
+   },
+   "LG": {
+    "n": 2600,
+    "unparsable": 0.0,
+    "timeout": 0.021,
+    "dyn_undeterminable": 0.022,
+    "pass": 0.715
+   },
+   "LH": {
+    "n": 1600,
+    "unparsable": 0.003,
+    "timeout": 0.023,
+    "dyn_undeterminable": 0.026,
+    "pass": 0.707
+   },
+   "LS": {
+    "n": 200,
+    "unparsable": 0.0,
+    "timeout": 0.01,
+    "dyn_undeterminable": 0.01,
+    "pass": 0.715
+   },
+   "LW": {
+    "n": 1200,
+    "unparsable": 0.003,
+    "timeout": 0.016,
+    "dyn_undeterminable": 0.02,
+    "pass": 0.703
+   },
+   "LX": {
+    "n": 1600,
+    "unparsable": 0.001,
+    "timeout": 0.006,
+    "dyn_undeterminable": 0.011,
+    "pass": 0.726
+   },
+   "P": {
+    "n": 2000,
+    "unparsable": 0.0,
+    "timeout": 0.011,
+    "dyn_undeterminable": 0.014,
+    "pass": 0.746
+   },
+   "RV": {
+    "n": 2389,
+    "unparsable": 0.0,
+    "timeout": 0.022,
+    "dyn_undeterminable": 0.022,
+    "pass": 0.686
+   },
+   "U": {
+    "n": 3000,
+    "unparsable": 0.001,
+    "timeout": 0.008,
+    "dyn_undeterminable": 0.011,
+    "pass": 0.73
+   }
+  }
+ },
+ "R2": {
+  "blocks": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "F",
+   "G",
+   "H",
+   "L",
+   "LD",
+   "P",
+   "U"
+  ],
+  "designed": 11100,
+  "raw_ok": 7500,
+  "raw_error_rows": 0,
+  "raw_ok_duplicates": 0,
+  "missing_raw": 3600,
+  "raw_not_designed": 0,
+  "scored": 7500,
+  "scored_duplicates": 0,
+  "missing_scored": 0,
+  "scored_without_raw": 0,
+  "empty_reply": 4,
+  "no_code_fence": 4,
+  "finish_reasons": {
+   "stop": 7496,
+   "length": 4
+  },
+  "model_versions": {
+   "gpt-5-mini-2025-08-07": 7500
+  },
+  "crash_signature": 0,
+  "per_block": {
+   "A": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.0,
+    "pass": 0.8
+   },
+   "B": {
+    "n": 900,
+    "unparsable": 0.0,
+    "timeout": 0.001,
+    "dyn_undeterminable": 0.007,
+    "pass": 0.787
+   },
+   "C": {
+    "n": 1200,
+    "unparsable": 0.0,
+    "timeout": 0.002,
+    "dyn_undeterminable": 0.002,
+    "pass": 0.789
+   },
+   "D": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.03,
+    "dyn_undeterminable": 0.03,
+    "pass": 0.75
+   },
+   "F": {
+    "n": 200,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.005,
+    "pass": 0.74
+   },
+   "G": {
+    "n": 200,
+    "unparsable": 0.0,
+    "timeout": 0.005,
+    "dyn_undeterminable": 0.005,
+    "pass": 0.775
+   },
+   "H": {
+    "n": 200,
+    "unparsable": 0.005,
+    "timeout": 0.005,
+    "dyn_undeterminable": 0.015,
+    "pass": 0.78
+   },
+   "L": {
+    "n": 1600,
+    "unparsable": 0.001,
+    "timeout": 0.003,
+    "dyn_undeterminable": 0.004,
+    "pass": 0.77
+   },
+   "LD": {
+    "n": 400,
+    "unparsable": 0.003,
+    "timeout": 0.02,
+    "dyn_undeterminable": 0.028,
+    "pass": 0.775
+   },
+   "P": {
+    "n": 2000,
+    "unparsable": 0.0,
+    "timeout": 0.001,
+    "dyn_undeterminable": 0.001,
+    "pass": 0.785
+   },
+   "U": {
+    "n": 600,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.002,
+    "pass": 0.79
+   }
+  }
+ },
+ "R3": {
+  "blocks": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "L",
+   "RQ"
+  ],
+  "designed": 8304,
+  "raw_ok": 8304,
+  "raw_error_rows": 0,
+  "raw_ok_duplicates": 0,
+  "missing_raw": 0,
+  "raw_not_designed": 0,
+  "scored": 8304,
+  "scored_duplicates": 0,
+  "missing_scored": 0,
+  "scored_without_raw": 0,
+  "empty_reply": 0,
+  "no_code_fence": 0,
+  "finish_reasons": {
+   "stop": 8303,
+   "length": 1
+  },
+  "model_versions": {
+   "qwen/qwen3-8b": 8304
+  },
+  "crash_signature": 0,
+  "per_block": {
+   "A": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.01,
+    "dyn_undeterminable": 0.16,
+    "pass": 0.69
+   },
+   "B": {
+    "n": 900,
+    "unparsable": 0.0,
+    "timeout": 0.019,
+    "dyn_undeterminable": 0.134,
+    "pass": 0.662
+   },
+   "C": {
+    "n": 1200,
+    "unparsable": 0.024,
+    "timeout": 0.018,
+    "dyn_undeterminable": 0.103,
+    "pass": 0.605
+   },
+   "D": {
+    "n": 100,
+    "unparsable": 0.03,
+    "timeout": 0.02,
+    "dyn_undeterminable": 0.09,
+    "pass": 0.53
+   },
+   "E": {
+    "n": 300,
+    "unparsable": 0.007,
+    "timeout": 0.023,
+    "dyn_undeterminable": 0.117,
+    "pass": 0.613
+   },
+   "F": {
+    "n": 200,
+    "unparsable": 0.005,
+    "timeout": 0.01,
+    "dyn_undeterminable": 0.18,
+    "pass": 0.67
+   },
+   "G": {
+    "n": 200,
+    "unparsable": 0.015,
+    "timeout": 0.025,
+    "dyn_undeterminable": 0.125,
+    "pass": 0.5
+   },
+   "H": {
+    "n": 200,
+    "unparsable": 0.01,
+    "timeout": 0.015,
+    "dyn_undeterminable": 0.125,
+    "pass": 0.59
+   },
+   "L": {
+    "n": 1600,
+    "unparsable": 0.049,
+    "timeout": 0.017,
+    "dyn_undeterminable": 0.117,
+    "pass": 0.571
+   },
+   "RQ": {
+    "n": 3504,
+    "unparsable": 0.112,
+    "timeout": 0.015,
+    "dyn_undeterminable": 0.176,
+    "pass": 0.489
+   }
+  }
+ },
+ "R4": {
+  "blocks": [
+   "A",
+   "C",
+   "D"
+  ],
+  "designed": 400,
+  "raw_ok": 400,
+  "raw_error_rows": 0,
+  "raw_ok_duplicates": 0,
+  "missing_raw": 0,
+  "raw_not_designed": 0,
+  "scored": 400,
+  "scored_duplicates": 0,
+  "missing_scored": 0,
+  "scored_without_raw": 0,
+  "empty_reply": 4,
+  "no_code_fence": 62,
+  "finish_reasons": {
+   "stop": 396,
+   "length": 4
+  },
+  "model_versions": {
+   "qwen/qwen3-8b": 400
+  },
+  "crash_signature": 0,
+  "per_block": {
+   "A": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.03,
+    "pass": 0.73
+   },
+   "C": {
+    "n": 200,
+    "unparsable": 0.015,
+    "timeout": 0.005,
+    "dyn_undeterminable": 0.045,
+    "pass": 0.735
+   },
+   "D": {
+    "n": 100,
+    "unparsable": 0.01,
+    "timeout": 0.01,
+    "dyn_undeterminable": 0.02,
+    "pass": 0.76
+   }
+  }
+ },
+ "R5": {
+  "blocks": [
+   "A",
+   "C",
+   "D",
+   "F",
+   "L"
+  ],
+  "designed": 2400,
+  "raw_ok": 2400,
+  "raw_error_rows": 0,
+  "raw_ok_duplicates": 0,
+  "missing_raw": 0,
+  "raw_not_designed": 0,
+  "scored": 2400,
+  "scored_duplicates": 0,
+  "missing_scored": 0,
+  "scored_without_raw": 0,
+  "empty_reply": 0,
+  "no_code_fence": 0,
+  "finish_reasons": {
+   "end_turn": 2400
+  },
+  "model_versions": {
+   "claude-sonnet-5-5": 2400
+  },
+  "crash_signature": 0,
+  "per_block": {
+   "A": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.0,
+    "pass": 0.85
+   },
+   "C": {
+    "n": 400,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.0,
+    "pass": 0.855
+   },
+   "D": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.01,
+    "dyn_undeterminable": 0.01,
+    "pass": 0.86
+   },
+   "F": {
+    "n": 200,
+    "unparsable": 0.0,
+    "timeout": 0.0,
+    "dyn_undeterminable": 0.01,
+    "pass": 0.86
+   },
+   "L": {
+    "n": 1600,
+    "unparsable": 0.0,
+    "timeout": 0.001,
+    "dyn_undeterminable": 0.003,
+    "pass": 0.847
+   }
+  }
+ },
+ "R6": {
+  "blocks": [
+   "A",
+   "D",
+   "L"
+  ],
+  "designed": 1800,
+  "raw_ok": 1800,
+  "raw_error_rows": 0,
+  "raw_ok_duplicates": 0,
+  "missing_raw": 0,
+  "raw_not_designed": 0,
+  "scored": 1800,
+  "scored_duplicates": 0,
+  "missing_scored": 0,
+  "scored_without_raw": 0,
+  "empty_reply": 0,
+  "no_code_fence": 1657,
+  "finish_reasons": {
+   "stop": 1800
+  },
+  "model_versions": {
+   "gpt-5-nano-2025-08-07": 1800
+  },
+  "crash_signature": 0,
+  "per_block": {
+   "A": {
+    "n": 100,
+    "unparsable": 0.01,
+    "timeout": 0.01,
+    "dyn_undeterminable": 0.03,
+    "pass": 0.68
+   },
+   "D": {
+    "n": 100,
+    "unparsable": 0.0,
+    "timeout": 0.04,
+    "dyn_undeterminable": 0.04,
+    "pass": 0.61
+   },
+   "L": {
+    "n": 1600,
+    "unparsable": 0.003,
+    "timeout": 0.014,
+    "dyn_undeterminable": 0.031,
+    "pass": 0.666
+   }
+  }
+ },
+ "repeat_independence": {
+  "R1 H rep2 vs A": {
+   "n": 100,
+   "identical_text": 2
+  },
+  "R1 LF2 vs LF rep1": {
+   "n": 800,
+   "identical_text": 6
+  },
+  "R2 H rep2 vs A": {
+   "n": 100,
+   "identical_text": 0
+  },
+  "R3 H rep2 vs A": {
+   "n": 100,
+   "identical_text": 79
+  }
+ },
+ "rv_prompt_not_longer": 0,
+ "rescore": {
+  "n": 200,
+  "differ": 0,
+  "cases": []
+ },
+ "flags": [
+  "R1 block D: unparsable 0.0, timeout 0.06",
+  "R2: missing_raw = 3600",
+  "R2: empty_reply = 4",
+  "R2: 4 replies not ended normally {'stop': 7496, 'length': 4}",
+  "R3 block RQ: unparsable 0.112, timeout 0.015",
+  "R3: 1 replies not ended normally {'stop': 8303, 'length': 1}",
+  "R4: empty_reply = 4",
+  "R4: 4 replies not ended normally {'stop': 396, 'length': 4}",
+  "R3 H rep2 vs A: 79/100 repeats identical to the original"
+ ]
+}

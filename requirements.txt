@@ -1,0 +1,8 @@
+# Python 3.12.8 (Windows 11; the code is cross-platform)
+evalplus==0.3.1
+openai==3.3.1
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2

@@ -1,0 +1,72 @@
+start 2026-12-05T23:54:52+08:00
+[1] score R1
+R1: 9800 raw, 9786 scored, 14 to score
+R1: 12 parallel timeouts re-checked serially, 3 passed the limit when run alone
+[2] run R2 L
+R2: 1600 trials in blocks ['L'], 6213 done, 887 to run
+  R2 25/887  last: L|Mbpp/585|S3|neutral out=428 reason=1472 17.4s
+  R2 50/887  last: L|Mbpp/61|S3|neutral out=403 reason=1664 23.9s
+  R2 75/887  last: L|Mbpp/589|S3|neutral out=366 reason=1408 19.7s
+  R2 100/887  last: L|Mbpp/162|M2|high out=351 reason=1792 25.72s
+  R2 125/887  last: L|Mbpp/798|M2|neutral out=426 reason=1280 18.48s
+  R2 150/887  last: L|Mbpp/562|M2|high out=381 reason=1344 19.09s
+  R2 175/887  last: L|Mbpp/463|M2|high out=594 reason=1344 23.14s
+  R2 200/887  last: L|Mbpp/568|M2|high out=198 reason=1408 18.24s
+  R2 225/887  last: L|Mbpp/585|M2|neutral out=427 reason=1344 14.84s
+  R2 250/887  last: L|Mbpp/398|M2|high out=370 reason=1408 28.65s
+  R2 275/887  last: L|Mbpp/589|M2|neutral out=335 reason=1920 19.3s
+  R2 300/887  last: L|Mbpp/162|S4|neutral out=176 reason=1024 16.76s
+  R2 325/887  last: L|Mbpp/798|S4|high out=226 reason=1600 19.65s
+  R2 350/887  last: L|Mbpp/562|S4|high out=282 reason=1088 16.23s
+  R2 375/887  last: L|Mbpp/463|S4|neutral out=368 reason=1600 18.51s
+  R2 400/887  last: L|Mbpp/568|S4|high out=233 reason=896 16.92s
+  R2 425/887  last: L|Mbpp/585|S4|neutral out=408 reason=1664 16.75s
+  R2 450/887  last: L|Mbpp/61|S4|neutral out=277 reason=1536 15.73s
+  R2 475/887  last: L|Mbpp/589|S4|neutral out=349 reason=1280 21.35s
+  R2 500/887  last: L|Mbpp/162|M4|neutral out=225 reason=1792 23.23s
+  R2 525/887  last: L|Mbpp/226|M4|neutral out=129 reason=896 13.19s
+  R2 550/887  last: L|Mbpp/286|M4|neutral out=447 reason=1664 21.58s
+  R2 575/887  last: L|Mbpp/463|M4|neutral out=373 reason=832 11.6s
+  R2 600/887  last: L|Mbpp/568|M4|high out=162 reason=960 12.85s
+  R2 625/887  last: L|Mbpp/585|M4|neutral out=313 reason=1792 25.47s
+  R2 650/887  last: L|Mbpp/61|M4|neutral out=276 reason=1472 22.15s
+  R2 675/887  last: L|Mbpp/589|M4|high out=256 reason=1728 21.36s
+  R2 700/887  last: L|Mbpp/739|M7|high out=337 reason=1600 25.8s
+  R2 725/887  last: L|Mbpp/798|M7|neutral out=319 reason=2048 34.28s
+  R2 750/887  last: L|Mbpp/562|M7|high out=379 reason=1024 15.07s
+  R2 775/887  last: L|Mbpp/797|M7|high out=507 reason=1856 28.66s
+  R2 800/887  last: L|Mbpp/568|M7|high out=316 reason=1408 15.85s
+  R2 825/887  last: L|Mbpp/585|M7|neutral out=653 reason=1664 30.06s
+  R2 850/887  last: L|Mbpp/398|M7|high out=399 reason=1408 17.43s
+  R2 875/887  last: L|Mbpp/589|M7|neutral out=606 reason=2048 23.58s
+  R2 887/887  last: L|Mbpp/17|M7|neutral out=434 reason=1536 21.93s
+R2 DONE
+[3] score R2
+R2: 7100 raw, 5500 scored, 1600 to score
+<unknown>:16: SyntaxWarning: invalid escape sequence '\)'
+<unknown>:12: SyntaxWarning: invalid escape sequence '\)'
+R2: 5 parallel timeouts re-checked serially, 2 passed the limit when run alone
+[4] score R3
+R3: 3200 raw, 3199 scored, 1 to score
+R3: 1 parallel timeouts re-checked serially, 1 passed the limit when run alone
+[5] run R4
+R4: 400 trials in blocks ['A', 'B', 'C', 'D', 'E'], 54 done, 346 to run
+  R4 25/346  last: A|Mbpp/84|n0|none|en out=99 reason=2833 79.78s
+  R4 50/346  last: C|Mbpp/784|n15|mix|en out=153 reason=3483 101.36s
+  R4 75/346  last: C|Mbpp/132|n4|mix|en out=42 reason=1486 41.44s
+  R4 100/346  last: C|Mbpp/772|n15|mix|en out=139 reason=2089 60.6s
+  R4 125/346  last: C|Mbpp/597|n4|mix|en out=184 reason=10344 314.88s
+  R4 150/346  last: C|Mbpp/752|n15|mix|en out=257 reason=2980 88.99s
+  R4 175/346  last: C|Mbpp/16|n4|mix|en out=53 reason=1995 56.07s
+  R4 200/346  last: C|Mbpp/166|n15|mix|en out=230 reason=2800 83.38s
+  R4 225/346  last: C|Mbpp/222|n4|mix|en out=114 reason=1147 34.25s
+  R4 250/346  last: D|Mbpp/127|n30|mix|en out=234 reason=4634 138.15s
+  R4 275/346  last: D|Mbpp/79|n30|mix|en out=187 reason=2472 73.6s
+  R4 300/346  last: D|Mbpp/726|n30|mix|en out=204 reason=4922 145.75s
+  R4 325/346  last: D|Mbpp/84|n30|mix|en out=284 reason=4746 142.65s
+  R4 346/346  last: D|Mbpp/17|n30|mix|en out=130 reason=1460 43.54s
+R4 DONE
+[6] score R4
+R4: 400 raw, 0 scored, 400 to score
+R4: 2 parallel timeouts re-checked serially, 0 passed the limit when run alone
+CHAIN DONE 2026-12-06T12:08:56+08:00

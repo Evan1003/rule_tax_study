@@ -1,0 +1,26 @@
+R1: 600 trials in blocks ['F', 'G', 'H'], 1400 done, 600 to run
+  R1 25/600  last: F|Mbpp/271|n15|irr|en out=472 reason=0 5.5s
+  R1 50/600  last: F|Mbpp/749|n30|irr|en out=391 reason=0 5.61s
+  R1 75/600  last: F|Mbpp/455|n15|irr|en out=317 reason=0 3.81s
+  R1 100/600  last: F|Mbpp/780|n15|irr|en out=572 reason=0 5.42s
+  R1 125/600  last: F|Mbpp/445|n15|irr|en out=599 reason=0 8.51s
+  R1 150/600  last: F|Mbpp/129|n15|irr|en out=521 reason=0 6.01s
+  R1 175/600  last: F|Mbpp/759|n30|irr|en out=437 reason=0 6.45s
+  R1 200/600  last: F|Mbpp/17|n30|irr|en out=111 reason=0 1.96s
+  R1 225/600  last: G|Mbpp/271|n30|mix|en|user out=405 reason=0 5.91s
+  R1 250/600  last: G|Mbpp/605|n8|mix|en|user out=304 reason=0 4.53s
+  R1 275/600  last: G|Mbpp/455|n30|mix|en|user out=403 reason=0 5.37s
+  R1 300/600  last: G|Mbpp/780|n30|mix|en|user out=479 reason=0 6.48s
+  R1 325/600  last: G|Mbpp/445|n8|mix|en|user out=317 reason=0 4.95s
+  R1 350/600  last: G|Mbpp/260|n30|mix|en|user out=583 reason=0 5.84s
+  R1 375/600  last: G|Mbpp/450|n30|mix|en|user out=379 reason=0 6.2s
+  R1 400/600  last: H|Mbpp/764|n0|none|en|rep2 out=236 reason=0 2.96s
+  R1 425/600  last: H|Mbpp/271|n0|none|en|rep2 out=497 reason=0 8.11s
+  R1 450/600  last: H|Mbpp/605|n0|none|en|rep2 out=389 reason=0 4.47s
+  R1 475/600  last: H|Mbpp/455|n0|none|en|rep2 out=465 reason=0 4.72s
+  R1 500/600  last: H|Mbpp/780|n30|mix|en|rep2 out=441 reason=0 5.7s
+  R1 525/600  last: H|Mbpp/445|n0|none|en|rep2 out=522 reason=0 5.57s
+  R1 550/600  last: H|Mbpp/260|n30|mix|en|rep2 out=645 reason=0 8.26s
+  R1 575/600  last: H|Mbpp/567|n0|none|en|rep2 out=290 reason=0 3.83s
+  R1 600/600  last: H|Mbpp/172|n30|mix|en|rep2 out=472 reason=0 6.97s
+R1 DONE

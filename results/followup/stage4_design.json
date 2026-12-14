@@ -1,0 +1,319 @@
+{
+ "hint_template": "Note: these rules interact. When you follow \"Do not use list, dict or set comprehensions or generator expressions; write explicit loops.\", still follow \"Do not use `while` loops.\".",
+ "generic": "Note: these rules interact. Before replying, check that your code follows every rule in this list.",
+ "dose": [
+  {
+   "target": "M2",
+   "high": "M3",
+   "neutral": "M14",
+   "k": [
+    0,
+    4,
+    8,
+    25
+   ],
+   "extra_pool": 27
+  },
+  {
+   "target": "M4",
+   "high": "S5",
+   "neutral": "M14",
+   "k": [
+    0,
+    4,
+    8,
+    25
+   ],
+   "extra_pool": 27
+  }
+ ],
+ "generalization": [
+  {
+   "target": "S6",
+   "high": "M3",
+   "V_high": 0.56,
+   "neutral": "M1",
+   "V_neutral": 0.03,
+   "background_pool": [
+    "M2",
+    "M13",
+    "M14",
+    "S1",
+    "S11",
+    "M10",
+    "M6",
+    "S13",
+    "S2",
+    "S15",
+    "M5",
+    "S10",
+    "S8"
+   ]
+  },
+  {
+   "target": "S5",
+   "high": "M3",
+   "V_high": 0.56,
+   "neutral": "M2",
+   "V_neutral": 0.0,
+   "background_pool": [
+    "M1",
+    "M13",
+    "S1",
+    "S11",
+    "M10",
+    "M14",
+    "M6",
+    "S13",
+    "S2",
+    "S15",
+    "M5",
+    "S10",
+    "S8"
+   ]
+  },
+  {
+   "target": "S12",
+   "high": "M8",
+   "V_high": 0.355,
+   "neutral": "M1",
+   "V_neutral": 0.005,
+   "background_pool": [
+    "S2",
+    "S7",
+    "S13",
+    "S14",
+    "M12",
+    "S11",
+    "M2",
+    "M15",
+    "M13",
+    "S1",
+    "M14",
+    "S4",
+    "S15"
+   ]
+  },
+  {
+   "target": "S3",
+   "high": "M8",
+   "V_high": 0.25,
+   "neutral": "S8",
+   "V_neutral": 0.02,
+   "background_pool": [
+    "S1",
+    "S6",
+    "S7",
+    "S10",
+    "S11",
+    "S13",
+    "S14",
+    "M1",
+    "M2",
+    "M4",
+    "M5",
+    "M6",
+    "M11",
+    "M13"
+   ]
+  },
+  {
+   "target": "M2",
+   "high": "M4",
+   "V_high": 0.145,
+   "neutral": "S4",
+   "V_neutral": -0.005,
+   "background_pool": [
+    "S1",
+    "S2",
+    "S5",
+    "S6",
+    "S7",
+    "S9",
+    "S15",
+    "M1",
+    "M7",
+    "M11",
+    "M13",
+    "M14",
+    "M15"
+   ]
+  },
+  {
+   "target": "S4",
+   "high": "M8",
+   "V_high": 0.285,
+   "neutral": "S10",
+   "V_neutral": -0.015,
+   "background_pool": [
+    "M2",
+    "S15",
+    "M3",
+    "M13",
+    "M1",
+    "M14",
+    "S7",
+    "S9",
+    "M5",
+    "S1",
+    "S2",
+    "S13",
+    "S11"
+   ]
+  },
+  {
+   "target": "M4",
+   "high": "S6",
+   "V_high": 0.305,
+   "neutral": "M7",
+   "V_neutral": -0.015,
+   "background_pool": [
+    "M14",
+    "M2",
+    "M1",
+    "S11",
+    "M10",
+    "M6",
+    "M9",
+    "M13",
+    "S15",
+    "S1",
+    "S9",
+    "S13",
+    "S7"
+   ]
+  },
+  {
+   "target": "M7",
+   "high": "S2",
+   "V_high": 0.0533,
+   "neutral": "S4",
+   "V_neutral": -0.0016,
+   "background_pool": [
+    "S9",
+    "M10",
+    "S7",
+    "M1",
+    "S12",
+    "M4",
+    "S1",
+    "S13",
+    "M5",
+    "S10",
+    "M11",
+    "S11",
+    "M6"
+   ]
+  },
+  {
+   "target": "M9",
+   "high": "M3",
+   "V_high": 0.205,
+   "neutral": "S12",
+   "V_neutral": 0.005,
+   "background_pool": [
+    "S9",
+    "S13",
+    "M1",
+    "M6",
+    "M12",
+    "M14",
+    "S7",
+    "M15",
+    "S2",
+    "S15",
+    "M4",
+    "S6",
+    "S14"
+   ]
+  },
+  {
+   "target": "M15",
+   "high": "M7",
+   "V_high": 0.2,
+   "neutral": "S9",
+   "V_neutral": 0.01,
+   "background_pool": [
+    "S11",
+    "S13",
+    "M3",
+    "M4",
+    "M6",
+    "S7",
+    "S15",
+    "M10",
+    "M12",
+    "S8",
+    "M1",
+    "S1",
+    "S14"
+   ]
+  },
+  {
+   "target": "S9",
+   "high": "S2",
+   "V_high": 0.16,
+   "neutral": "S8",
+   "V_neutral": 0.0,
+   "background_pool": [
+    "S7",
+    "S11",
+    "M10",
+    "S5",
+    "M1",
+    "M3",
+    "M12",
+    "S1",
+    "S3",
+    "S13",
+    "M4",
+    "M14",
+    "S15"
+   ]
+  },
+  {
+   "target": "M3",
+   "high": "M2",
+   "V_high": 0.125,
+   "neutral": "S15",
+   "V_neutral": -0.015,
+   "background_pool": [
+    "S13",
+    "M6",
+    "S11",
+    "M15",
+    "M8",
+    "M9",
+    "S1",
+    "S2",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S14"
+   ]
+  },
+  {
+   "target": "S2",
+   "high": "S5",
+   "V_high": 0.105,
+   "neutral": "M14",
+   "V_neutral": 0.015,
+   "background_pool": [
+    "S3",
+    "S4",
+    "S8",
+    "S10",
+    "M6",
+    "M9",
+    "S13",
+    "M1",
+    "S7",
+    "S11",
+    "M5",
+    "M11",
+    "S1"
+   ]
+  }
+ ]
+}

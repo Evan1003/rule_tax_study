@@ -1,0 +1,222 @@
+{
+ "R1": {
+  "per_target": [
+   {
+    "target": "S5",
+    "high": "M4",
+    "neutral": "M1",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S6",
+    "high": "M4",
+    "neutral": "M2",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 0.97,
+    "comply_neutral": 1.0,
+    "neutral_only": 3,
+    "high_only": 0,
+    "mcnemar_p": 0.25
+   },
+   {
+    "target": "S12",
+    "high": "M10",
+    "neutral": "S7",
+    "V_high": 0.615,
+    "n": 100,
+    "comply_high": 0.97,
+    "comply_neutral": 1.0,
+    "neutral_only": 3,
+    "high_only": 0,
+    "mcnemar_p": 0.25
+   },
+   {
+    "target": "S3",
+    "high": "S12",
+    "neutral": "M4",
+    "V_high": 0.49,
+    "n": 100,
+    "comply_high": 0.98,
+    "comply_neutral": 1.0,
+    "neutral_only": 2,
+    "high_only": 0,
+    "mcnemar_p": 0.5
+   },
+   {
+    "target": "M2",
+    "high": "M3",
+    "neutral": "M14",
+    "V_high": 0.395,
+    "n": 100,
+    "comply_high": 0.65,
+    "comply_neutral": 0.85,
+    "neutral_only": 21,
+    "high_only": 1,
+    "mcnemar_p": 1.0967254638671875e-05
+   },
+   {
+    "target": "S4",
+    "high": "M10",
+    "neutral": "M2",
+    "V_high": 0.335,
+    "n": 100,
+    "comply_high": 0.99,
+    "comply_neutral": 0.98,
+    "neutral_only": 1,
+    "high_only": 2,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M4",
+    "high": "S5",
+    "neutral": "M14",
+    "V_high": 0.325,
+    "n": 100,
+    "comply_high": 0.83,
+    "comply_neutral": 1.0,
+    "neutral_only": 17,
+    "high_only": 0,
+    "mcnemar_p": 1.52587890625e-05
+   },
+   {
+    "target": "M7",
+    "high": "S8",
+    "neutral": "M10",
+    "V_high": 0.24,
+    "n": 98,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   }
+  ],
+  "pooled_OR_comply_high_vs_neutral": 0.2589621906594633,
+  "p_one_sided": 9.934205380535133e-08,
+  "comply_high": 0.9237500000000001,
+  "comply_neutral": 0.97875
+ },
+ "R2": {
+  "per_target": [
+   {
+    "target": "S5",
+    "high": "M4",
+    "neutral": "M1",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S6",
+    "high": "M4",
+    "neutral": "M2",
+    "V_high": 0.71,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S12",
+    "high": "M10",
+    "neutral": "S7",
+    "V_high": 0.615,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 0.99,
+    "neutral_only": 0,
+    "high_only": 1,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "S3",
+    "high": "S12",
+    "neutral": "M4",
+    "V_high": 0.49,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M2",
+    "high": "M3",
+    "neutral": "M14",
+    "V_high": 0.395,
+    "n": 100,
+    "comply_high": 0.92,
+    "comply_neutral": 0.98,
+    "neutral_only": 7,
+    "high_only": 1,
+    "mcnemar_p": 0.0703125
+   },
+   {
+    "target": "S4",
+    "high": "M10",
+    "neutral": "M2",
+    "V_high": 0.335,
+    "n": 100,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   },
+   {
+    "target": "M4",
+    "high": "S5",
+    "neutral": "M14",
+    "V_high": 0.325,
+    "n": 100,
+    "comply_high": 0.98,
+    "comply_neutral": 1.0,
+    "neutral_only": 2,
+    "high_only": 0,
+    "mcnemar_p": 0.5
+   },
+   {
+    "target": "M7",
+    "high": "S8",
+    "neutral": "M10",
+    "V_high": 0.24,
+    "n": 99,
+    "comply_high": 1.0,
+    "comply_neutral": 1.0,
+    "neutral_only": 0,
+    "high_only": 0,
+    "mcnemar_p": 1.0
+   }
+  ],
+  "pooled_OR_comply_high_vs_neutral": 0.49118296362533936,
+  "p_one_sided": 0.060650614385292734,
+  "comply_high": 0.9875,
+  "comply_neutral": 0.9962500000000001
+ },
+ "holm": [
+  {
+   "regime": "R1",
+   "p": 9.934205380535133e-08,
+   "p_holm": 1.9868410761070265e-07
+  },
+  {
+   "regime": "R2",
+   "p": 0.060650614385292734,
+   "p_holm": 0.060650614385292734
+  }
+ ]
+}

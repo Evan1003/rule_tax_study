@@ -1,0 +1,23 @@
+{
+ "positive": {
+  "M2": "Write every loop as a `for` loop.",
+  "M3": "Build every list, dict, set or sequence with explicit `for` loop statements.",
+  "M4": "The module must be self-contained: use only built-in functions and types.",
+  "M5": "Define every function with `def`.",
+  "M12": "When items must be ordered, implement the ordering yourself with loops.",
+  "M13": "When you need indices while iterating, use `enumerate`.",
+  "M15": "Handle every error and edge case with explicit `if` checks only."
+ },
+ "source_rewrites": {
+  "S5": "Every function parameter must have a type annotation written with built-in types such as `int`, `list[int]` or `dict[str, int]`.",
+  "S6": "Every function must have a return type annotation written with built-in types such as `int`, `list[int]` or `dict[str, int]`."
+ },
+ "self_message": "Check your module against every project rule above and fix any violation. Reply with the complete module in a single ```python code block.",
+ "tool_format": [
+  "The project's rule checker reported these violations:",
+  "- <rule text> (one per violated rule)",
+  "Fix them and reply with the complete module in a single ```python code block."
+ ],
+ "rv_bases": 1800,
+ "rv_tool_calls": 589
+}

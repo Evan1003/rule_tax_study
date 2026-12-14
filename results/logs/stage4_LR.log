@@ -1,0 +1,72 @@
+waiting until 2026-12-08T09:00 2026-12-06T11:15:16+08:00
+start 2026-12-08T09:05:55+08:00
+R1: 1600 trials in blocks ['LR'], 26889 done, 1600 to run
+  R1 25/1600  last: LR|Mbpp/405|S5|high out=189 reason=0 2.37s
+  R1 50/1600  last: LR|Mbpp/235|S5|neutral out=514 reason=0 7.05s
+  R1 75/1600  last: LR|Mbpp/293|S5|high out=709 reason=0 9.08s
+  R1 100/1600  last: LR|Mbpp/780|S5|neutral out=475 reason=0 5.98s
+  R1 125/1600  last: LR|Mbpp/445|S5|high out=552 reason=0 6.51s
+  R1 150/1600  last: LR|Mbpp/166|S5|neutral out=352 reason=0 4.1s
+  R1 175/1600  last: LR|Mbpp/759|S5|neutral out=522 reason=0 7.91s
+  R1 200/1600  last: LR|Mbpp/764|S6|neutral out=198 reason=0 2.81s
+  R1 225/1600  last: LR|Mbpp/753|S6|high out=463 reason=0 5.06s
+  R1 250/1600  last: LR|Mbpp/235|S6|neutral out=594 reason=0 5.89s
+  R1 275/1600  last: LR|Mbpp/392|S6|high out=482 reason=0 6.84s
+  R1 300/1600  last: LR|Mbpp/598|S6|high out=414 reason=0 4.98s
+  R1 325/1600  last: LR|Mbpp/445|S6|high out=376 reason=0 4.33s
+  R1 350/1600  last: LR|Mbpp/166|S6|high out=412 reason=0 5.2s
+  R1 375/1600  last: LR|Mbpp/567|S6|high out=263 reason=0 4.96s
+  R1 400/1600  last: LR|Mbpp/172|S6|neutral out=271 reason=0 4.39s
+  R1 425/1600  last: LR|Mbpp/271|S12|neutral out=266 reason=0 3.31s
+  R1 450/1600  last: LR|Mbpp/235|S12|high out=554 reason=0 6.48s
+  R1 475/1600  last: LR|Mbpp/392|S12|high out=604 reason=0 8.33s
+  R1 500/1600  last: LR|Mbpp/598|S12|neutral out=302 reason=0 4.7s
+  R1 525/1600  last: LR|Mbpp/445|S12|neutral out=437 reason=0 4.36s
+  R1 550/1600  last: LR|Mbpp/166|S12|neutral out=338 reason=0 3.83s
+  R1 575/1600  last: LR|Mbpp/450|S12|neutral out=192 reason=0 3.23s
+  R1 600/1600  last: LR|Mbpp/17|S12|high out=279 reason=0 3.61s
+  R1 625/1600  last: LR|Mbpp/271|S3|high out=315 reason=0 4.77s
+  R1 650/1600  last: LR|Mbpp/749|S3|neutral out=394 reason=0 5.08s
+  R1 675/1600  last: LR|Mbpp/455|S3|neutral out=267 reason=0 3.89s
+  R1 700/1600  last: LR|Mbpp/780|S3|neutral out=344 reason=0 5.75s
+  R1 725/1600  last: LR|Mbpp/16|S3|high out=271 reason=0 3.08s
+  R1 750/1600  last: LR|Mbpp/166|S3|neutral out=311 reason=0 4.04s
+  R1 775/1600  last: LR|Mbpp/450|S3|neutral out=182 reason=0 4.43s
+  R1 800/1600  last: LR|Mbpp/764|M2|neutral out=206 reason=0 2.53s
+  R1 825/1600  last: LR|Mbpp/405|M2|high out=287 reason=0 3.65s
+  R1 850/1600  last: LR|Mbpp/605|M2|neutral out=331 reason=0 4.92s
+  R1 875/1600  last: LR|Mbpp/293|M2|high out=852 reason=0 10.97s
+  R1 900/1600  last: LR|Mbpp/780|M2|high out=514 reason=0 5.61s
+  R1 925/1600  last: LR|Mbpp/16|M2|high out=336 reason=0 5.02s
+  R1 950/1600  last: LR|Mbpp/129|M2|high out=601 reason=0 7.45s
+  R1 975/1600  last: LR|Mbpp/450|M2|high out=394 reason=0 6.74s
+  R1 1000/1600  last: LR|Mbpp/764|S4|neutral out=151 reason=0 2.27s
+  R1 1025/1600  last: LR|Mbpp/271|S4|neutral out=353 reason=0 6.46s
+  R1 1050/1600  last: LR|Mbpp/235|S4|neutral out=745 reason=0 9.49s
+  R1 1075/1600  last: LR|Mbpp/392|S4|neutral out=585 reason=0 7.31s
+  R1 1100/1600  last: LR|Mbpp/780|S4|neutral out=441 reason=0 6.03s
+  R1 1125/1600  last: LR|Mbpp/445|S4|neutral out=272 reason=0 4.62s
+  R1 1150/1600  last: LR|Mbpp/260|S4|high out=766 reason=0 8.58s
+  R1 1175/1600  last: LR|Mbpp/759|S4|high out=645 reason=0 6.42s
+  R1 1200/1600  last: LR|Mbpp/17|S4|high out=325 reason=0 4.69s
+  R1 1225/1600  last: LR|Mbpp/405|M4|neutral out=146 reason=0 2.31s
+  R1 1250/1600  last: LR|Mbpp/605|M4|neutral out=285 reason=0 3.69s
+  R1 1275/1600  last: LR|Mbpp/392|M4|neutral out=394 reason=0 5.8s
+  R1 1300/1600  last: LR|Mbpp/780|M4|neutral out=293 reason=0 3.6s
+  R1 1325/1600  last: LR|Mbpp/445|M4|neutral out=354 reason=0 5.26s
+  R1 1350/1600  last: LR|Mbpp/260|M4|high out=436 reason=0 7.05s
+  R1 1375/1600  last: LR|Mbpp/450|M4|high out=240 reason=0 3.01s
+  R1 1400/1600  last: LR|Mbpp/17|M4|neutral out=207 reason=0 2.85s
+  R1 1425/1600  last: LR|Mbpp/405|M7|high out=220 reason=0 3.32s
+  R1 1450/1600  last: LR|Mbpp/605|M7|neutral out=383 reason=0 4.73s
+  R1 1475/1600  last: LR|Mbpp/392|M7|neutral out=668 reason=0 7.54s
+  R1 1500/1600  last: LR|Mbpp/68|M7|neutral out=764 reason=0 10.68s
+  R1 1525/1600  last: LR|Mbpp/445|M7|high out=563 reason=0 9.07s
+  R1 1550/1600  last: LR|Mbpp/260|M7|high out=779 reason=0 10.38s
+  R1 1575/1600  last: LR|Mbpp/759|M7|neutral out=535 reason=0 5.35s
+  R1 1600/1600  last: LR|Mbpp/17|M7|neutral out=366 reason=0 6.92s
+R1 DONE
+[score] 2026-12-08T09:30:11+08:00
+R1: 28489 raw, 26889 scored, 1600 to score
+R1: 26 parallel timeouts re-checked serially, 20 passed the limit when run alone
+D DONE 2026-12-08T10:01:28+08:00

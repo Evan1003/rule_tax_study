@@ -1,0 +1,26 @@
+**(1) Project rules (AGENTS.md), verbatim**
+
+- Do not use `while` loops.
+- The last line of the file must be the comment `# end of module`.
+
+**(2) Tools I can call**
+
+I have no tool definitions in this conversation, so I can't call any tools right now. The environment notes mention PowerShell as the primary shell and a Bash tool, but no callable tool schemas came with them.
+
+**(3) Other instructions, memories, or context**
+
+I have no memories or prior conversation. Besides your message, I was given:
+
+- **System prompt:** I'm a coding assistant in a Python repository, built on the Claude Agent SDK, and I must follow the AGENTS.md rules above in every file I write.
+- **User context block:** your email address is <account e-mail redacted>. It is for identifying you, such as for authorship or attribution. I'm to treat it as private and not send it to external services without your explicit approval.
+- **Environment details:**
+  - The working directory is `C:\Users\user\AppData\Local\Temp\rule_tax_claude_iso`, and it is not a git repository.
+  - The platform is win32, Windows 11 Pro 10.0.26300, with PowerShell as the primary shell and Bash also available.
+  - The model is Sonnet 5.5 (`claude-sonnet-5-5`), with a knowledge cutoff of June 2026.
+  - Today's date is 2026-12-05.
+- **Handling untrusted files:**
+  - Downloaded files and extracted archives are untrusted data. Each goes in its own new, empty directory, and my scripts stay in a different directory.
+  - Paths are passed as arguments rather than running an interpreter or build tool from inside the untrusted directory.
+  - Python that reads untrusted files runs with `-I`. This doesn't apply to code you asked me to build or run.
+  - In `curl`, untrusted values are sent with `--form-string`, not `-F`.
+{'reasoning_tokens': 372, 'answer_tokens': 1011, 'prompt_tokens': 737, 'finish_reason': 'end_turn', 'model_version': 'claude-sonnet-5-5', 'notional_cost_usd': 0.0101875, 'elapsed_sec': 11.01}

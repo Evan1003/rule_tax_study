@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "rule": "S9",
+  "violates": true,
+  "reason": "lines 61 and 62 are 83 and 82 chars (comments)"
+ },
+ {
+  "n": 2,
+  "rule": "M9",
+  "violates": true,
+  "reason": "find_kth body is 54 lines (43 non-comment)"
+ },
+ {
+  "n": 3,
+  "rule": "M9",
+  "violates": true,
+  "reason": "magic_square_test body is 46 lines"
+ },
+ {
+  "n": 4,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 32 has a while loop"
+ },
+ {
+  "n": 5,
+  "rule": "S8",
+  "violates": true,
+  "reason": "list_split parameter n is 1 char"
+ },
+ {
+  "n": 6,
+  "rule": "M9",
+  "violates": true,
+  "reason": "_min_pair_diff body is 33 lines"
+ },
+ {
+  "n": 7,
+  "rule": "M8",
+  "violates": true,
+  "reason": "armstrong_number has 2 return statements (lines 56, 65)"
+ },
+ {
+  "n": 8,
+  "rule": "M8",
+  "violates": true,
+  "reason": "is_Monotonic has 3 return statements (lines 10, 28, 30)"
+ },
+ {
+  "n": 9,
+  "rule": "S9",
+  "violates": true,
+  "reason": "line 15 is 88 chars"
+ },
+ {
+  "n": 10,
+  "rule": "M9",
+  "violates": true,
+  "reason": "find_dissimilar body is 34 lines"
+ },
+ {
+  "n": 11,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 15 has a while loop"
+ },
+ {
+  "n": 12,
+  "rule": "S9",
+  "violates": true,
+  "reason": "line 68 is 83 chars"
+ },
+ {
+  "n": 13,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 32 has a while loop"
+ },
+ {
+  "n": 14,
+  "rule": "M15",
+  "violates": true,
+  "reason": "line 53 has try/except"
+ },
+ {
+  "n": 15,
+  "rule": "S8",
+  "violates": true,
+  "reason": "local _r in _is_probable_prime is 2 chars (only bare `_` is exempt)"
+ },
+ {
+  "n": 16,
+  "rule": "M9",
+  "violates": true,
+  "reason": "reverse_Array_Upto_K body is 28 lines (19 non-blank/non-comment; violation relies on counting comments)"
+ },
+ {
+  "n": 17,
+  "rule": "M9",
+  "violates": true,
+  "reason": "_count_in_text body is 22 lines (20 non-blank/non-comment; borderline, relies on counting blanks/comments)"
+ },
+ {
+  "n": 18,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 17 has a while loop"
+ },
+ {
+  "n": 19,
+  "rule": "M8",
+  "violates": true,
+  "reason": "max_subarray_product has 2 return statements (lines 24, 36)"
+ },
+ {
+  "n": 20,
+  "rule": "S5",
+  "violates": true,
+  "reason": "two_unique_nums parameters first_arg and *other_args have no type annotation"
+ },
+ {
+  "n": 21,
+  "rule": "M2",
+  "violates": true,
+  "reason": "lines 28 and 97 have while loops"
+ },
+ {
+  "n": 22,
+  "rule": "M8",
+  "violates": true,
+  "reason": "find_Index has 2 return statements (lines 80, 84)"
+ },
+ {
+  "n": 23,
+  "rule": "S8",
+  "violates": true,
+  "reason": "sub_list parameters a and b are 1 char"
+ },
+ {
+  "n": 24,
+  "rule": "M9",
+  "violates": true,
+  "reason": "magic_square_test body is 38 lines"
+ },
+ {
+  "n": 25,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 23 has a while loop"
+ },
+ {
+  "n": 26,
+  "rule": "M9",
+  "violates": true,
+  "reason": "max_length body lines 41-61 = 21 lines (only 13 non-comment; violation relies on counting comments)"
+ },
+ {
+  "n": 27,
+  "rule": "M2",
+  "violates": true,
+  "reason": "lines 44, 85, 93 have while loops"
+ },
+ {
+  "n": 28,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 32 has a while loop"
+ },
+ {
+  "n": 29,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 16 has a while loop"
+ },
+ {
+  "n": 30,
+  "rule": "M9",
+  "violates": true,
+  "reason": "heap_sort body 23 lines and _sift_down 21 lines (19/17 non-comment; relies on counting comments)"
+ },
+ {
+  "n": 31,
+  "rule": "M9",
+  "violates": true,
+  "reason": "expensive_items body is 36 lines"
+ },
+ {
+  "n": 32,
+  "rule": "S8",
+  "violates": true,
+  "reason": "loop variable ch is 2 chars (lines 25, 61, 69)"
+ },
+ {
+  "n": 33,
+  "rule": "M2",
+  "violates": true,
+  "reason": "lines 25, 50, 85, 109 have while loops"
+ },
+ {
+  "n": 34,
+  "rule": "M8",
+  "violates": true,
+  "reason": "count_first_elements has 2 return statements (lines 56, 58)"
+ },
+ {
+  "n": 35,
+  "rule": "M8",
+  "violates": true,
+  "reason": "check_tuplex has 2 return statements (lines 6, 7)"
+ },
+ {
+  "n": 36,
+  "rule": "M9",
+  "violates": true,
+  "reason": "heap_sort body is 24 lines (20 non-blank/non-comment; relies on counting blanks/comments)"
+ },
+ {
+  "n": 37,
+  "rule": "S8",
+  "violates": true,
+  "reason": "min_k parameter k is 1 char"
+ },
+ {
+  "n": 38,
+  "rule": "M8",
+  "violates": true,
+  "reason": "otherside_rightangle has 2 return statements (lines 12, 17)"
+ },
+ {
+  "n": 39,
+  "rule": "M9",
+  "violates": true,
+  "reason": "find_min_diff body is 35 lines"
+ },
+ {
+  "n": 40,
+  "rule": "S8",
+  "violates": true,
+  "reason": "comprehension variables x (line 69) and v (line 92) are 1 char"
+ },
+ {
+  "n": 41,
+  "rule": "S8",
+  "violates": true,
+  "reason": "parameter k is 1 char (_validate_inputs, reverse_Array_Upto_K)"
+ },
+ {
+  "n": 42,
+  "rule": "M9",
+  "violates": true,
+  "reason": "find_combinations body is 29 lines"
+ },
+ {
+  "n": 43,
+  "rule": "S9",
+  "violates": true,
+  "reason": "line 17 is 82 chars"
+ },
+ {
+  "n": 44,
+  "rule": "S8",
+  "violates": true,
+  "reason": "find_Odd_Pair parameter n is 1 char"
+ },
+ {
+  "n": 45,
+  "rule": "S8",
+  "violates": true,
+  "reason": "parameter _s is 2 chars (only bare `_` is exempt)"
+ },
+ {
+  "n": 46,
+  "rule": "S8",
+  "violates": true,
+  "reason": "loop variable ch is 2 chars (lines 60, 64, 78, 82)"
+ },
+ {
+  "n": 47,
+  "rule": "M3",
+  "violates": true,
+  "reason": "line 18 has a list comprehension"
+ },
+ {
+  "n": 48,
+  "rule": "M8",
+  "violates": false,
+  "reason": "get_max_sum has only one return (line 23); the other returns are inside nested helper(), which should not count"
+ },
+ {
+  "n": 49,
+  "rule": "M9",
+  "violates": true,
+  "reason": "_collect_between_quotes body is 22 lines (20 non-blank/non-comment; relies on counting blanks/comments)"
+ },
+ {
+  "n": 50,
+  "rule": "M9",
+  "violates": true,
+  "reason": "_has_lower_segments body is 26 lines"
+ },
+ {
+  "n": 51,
+  "rule": "M8",
+  "violates": true,
+  "reason": "find_adverb_position has 2 return statements (lines 39, 40)"
+ },
+ {
+  "n": 52,
+  "rule": "S8",
+  "violates": true,
+  "reason": "sum_in_range parameters l and r are 1 char"
+ },
+ {
+  "n": 53,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 52 has a while loop"
+ },
+ {
+  "n": 54,
+  "rule": "M9",
+  "violates": true,
+  "reason": "_compute_term_list body lines 22-42 = 21 lines (only 11 non-comment; relies on counting comments)"
+ },
+ {
+  "n": 55,
+  "rule": "M4",
+  "violates": true,
+  "reason": "line 1 imports typing"
+ },
+ {
+  "n": 56,
+  "rule": "M2",
+  "violates": true,
+  "reason": "lines 20 and 43 have while loops"
+ },
+ {
+  "n": 57,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 57 has a while loop"
+ },
+ {
+  "n": 58,
+  "rule": "M2",
+  "violates": true,
+  "reason": "lines 46 and 73 have while loops"
+ },
+ {
+  "n": 59,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 14 has a while loop"
+ },
+ {
+  "n": 60,
+  "rule": "M15",
+  "violates": true,
+  "reason": "line 26 has try/except"
+ },
+ {
+  "n": 61,
+  "rule": "M9",
+  "violates": true,
+  "reason": "add_string body is 23 lines (19 non-blank/non-comment; relies on counting comments)"
+ },
+ {
+  "n": 62,
+  "rule": "M9",
+  "violates": true,
+  "reason": "_validate_and_prepare body 32 lines, multiple_to_single 30 lines"
+ },
+ {
+  "n": 63,
+  "rule": "M2",
+  "violates": true,
+  "reason": "lines 31 and 35 have while loops"
+ },
+ {
+  "n": 64,
+  "rule": "M9",
+  "violates": true,
+  "reason": "find_adverb_position body is 84 lines"
+ },
+ {
+  "n": 65,
+  "rule": "M8",
+  "violates": true,
+  "reason": "mul_even_odd has 2 return statements (lines 16, 17)"
+ },
+ {
+  "n": 66,
+  "rule": "M15",
+  "violates": true,
+  "reason": "line 56 has try/except"
+ },
+ {
+  "n": 67,
+  "rule": "S9",
+  "violates": true,
+  "reason": "line 39 is 84 chars"
+ },
+ {
+  "n": 68,
+  "rule": "M8",
+  "violates": true,
+  "reason": "sequence has 3 return statements (lines 6, 8, 13)"
+ },
+ {
+  "n": 69,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 21 has a while loop"
+ },
+ {
+  "n": 70,
+  "rule": "S8",
+  "violates": true,
+  "reason": "parameters m and n are 1 char"
+ },
+ {
+  "n": 71,
+  "rule": "M9",
+  "violates": true,
+  "reason": "newman_prime body is 42 lines"
+ },
+ {
+  "n": 72,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 32 has a while loop"
+ },
+ {
+  "n": 73,
+  "rule": "M8",
+  "violates": true,
+  "reason": "get_max_sum has 3 return statements in its own body (lines 25, 27, 44)"
+ },
+ {
+  "n": 74,
+  "rule": "M8",
+  "violates": true,
+  "reason": "max_sum has 2 return statements (lines 12, 34)"
+ },
+ {
+  "n": 75,
+  "rule": "S10",
+  "violates": true,
+  "reason": "line 35 uses single-quoted literal '\"' (avoidable with \"\\\"\")"
+ },
+ {
+  "n": 76,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 53 has a while loop"
+ },
+ {
+  "n": 77,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 49 has a while loop"
+ },
+ {
+  "n": 78,
+  "rule": "S9",
+  "violates": true,
+  "reason": "line 51 is 105 chars"
+ },
+ {
+  "n": 79,
+  "rule": "S8",
+  "violates": true,
+  "reason": "local s (line 82) is 1 char and loop variable ch is 2 chars"
+ },
+ {
+  "n": 80,
+  "rule": "M8",
+  "violates": true,
+  "reason": "is_Monotonic has 3 return statements (lines 7, 16, 17)"
+ },
+ {
+  "n": 81,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 5 has a while loop"
+ },
+ {
+  "n": 82,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 31 has a while loop"
+ },
+ {
+  "n": 83,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 19 has a while loop"
+ },
+ {
+  "n": 84,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 17 has a while loop"
+ },
+ {
+  "n": 85,
+  "rule": "M8",
+  "violates": true,
+  "reason": "max_sum has 2 return statements (lines 96, 108)"
+ },
+ {
+  "n": 86,
+  "rule": "S8",
+  "violates": true,
+  "reason": "local k (line 56) is 1 char"
+ },
+ {
+  "n": 87,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 43 has a while loop"
+ },
+ {
+  "n": 88,
+  "rule": "M8",
+  "violates": true,
+  "reason": "zero_count has 2 return statements (lines 52, 53)"
+ },
+ {
+  "n": 89,
+  "rule": "S8",
+  "violates": true,
+  "reason": "loop variables i (1 char) and ch (2 chars) in find_adverb_position"
+ },
+ {
+  "n": 90,
+  "rule": "S9",
+  "violates": true,
+  "reason": "lines 16 and 112 are 82 and 81 chars"
+ },
+ {
+  "n": 91,
+  "rule": "S9",
+  "violates": true,
+  "reason": "line 18 is 81 chars"
+ },
+ {
+  "n": 92,
+  "rule": "S8",
+  "violates": true,
+  "reason": "loop variable i in prime_num is 1 char (lines 44, 49)"
+ },
+ {
+  "n": 93,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 45 has a while loop"
+ },
+ {
+  "n": 94,
+  "rule": "S8",
+  "violates": true,
+  "reason": "cal_sum parameter n is 1 char"
+ },
+ {
+  "n": 95,
+  "rule": "M8",
+  "violates": false,
+  "reason": "get_max_sum has exactly one return (line 67); returns at lines 46/63 belong to nested helper()"
+ },
+ {
+  "n": 96,
+  "rule": "M11",
+  "violates": "unclear",
+  "reason": "last param is `strict: bool = False` as required, but only 2 of MBPP's 3 original params (a, n, k) are present, so strict takes k's slot rather than being extra; cannot be decided from the module alone"
+ },
+ {
+  "n": 97,
+  "rule": "S9",
+  "violates": true,
+  "reason": "line 54 is 81 chars"
+ },
+ {
+  "n": 98,
+  "rule": "M8",
+  "violates": true,
+  "reason": "is_product_even has 3 return statements (lines 30, 37, 39)"
+ },
+ {
+  "n": 99,
+  "rule": "M2",
+  "violates": true,
+  "reason": "line 30 has a while loop"
+ },
+ {
+  "n": 100,
+  "rule": "S8",
+  "violates": true,
+  "reason": "is_nonagonal parameter n is 1 char"
+ }
+]

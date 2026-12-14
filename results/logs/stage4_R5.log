@@ -1,0 +1,77 @@
+start 2026-12-06T08:44:22+08:00
+R5: 1600 trials in blocks ['L'], 800 done, 1600 to run
+  R5 25/1600  last: L|Mbpp/271|S5|high out=447 reason=233 6.67s
+  R5 50/1600  last: L|Mbpp/749|S5|neutral out=184 reason=0 5.07s
+  R5 75/1600  last: L|Mbpp/455|S5|high out=206 reason=0 4.69s
+  R5 100/1600  last: L|Mbpp/780|S5|neutral out=574 reason=276 6.66s
+  R5 125/1600  last: L|Mbpp/445|S5|high out=247 reason=0 5.06s
+  R5 150/1600  last: L|Mbpp/260|S5|neutral out=617 reason=285 7.83s
+  R5 175/1600  last: L|Mbpp/450|S5|high out=177 reason=0 4.68s
+  R5 200/1600  last: L|Mbpp/17|S5|neutral out=160 reason=0 4.72s
+  R5 225/1600  last: L|Mbpp/271|S6|neutral out=212 reason=0 5.17s
+  R5 250/1600  last: L|Mbpp/749|S6|neutral out=212 reason=0 5.17s
+  R5 275/1600  last: L|Mbpp/455|S6|high out=248 reason=0 5.16s
+  R5 300/1600  last: L|Mbpp/780|S6|neutral out=465 reason=179 6.45s
+  R5 325/1600  last: L|Mbpp/445|S6|high out=243 reason=0 5.41s
+  R5 350/1600  last: L|Mbpp/260|S6|neutral out=689 reason=350 8.15s
+  R5 375/1600  last: L|Mbpp/450|S6|high out=186 reason=0 4.8s
+  R5 400/1600  last: L|Mbpp/17|S6|neutral out=160 reason=0 4.73s
+  R5 425/1600  last: L|Mbpp/271|S12|neutral out=436 reason=195 6.59s
+  R5 450/1600  last: L|Mbpp/749|S12|high out=797 reason=379 9.32s
+  R5 475/1600  last: L|Mbpp/455|S12|neutral out=216 reason=0 5.22s
+  R5 500/1600  last: L|Mbpp/780|S12|neutral out=632 reason=293 8.22s
+  R5 525/1600  last: L|Mbpp/445|S12|neutral out=313 reason=0 5.84s
+  R5 550/1600  last: L|Mbpp/260|S12|high out=915 reason=375 9.87s
+  R5 575/1600  last: L|Mbpp/450|S12|high out=434 reason=133 6.65s
+  R5 600/1600  last: L|Mbpp/17|S12|high out=261 reason=0 5.4s
+  retry L|Mbpp/127|S3|high 1: RuntimeError('claude cli:  \'"C:\\Users\\user\\AppData\\Roaming\\npm\\\\node_modules\\@anthropic-ai\\claude-code\\bin\\claude.exe"\' is not recognized as an internal or external command,\no
+  retry L|Mbpp/127|S3|neutral 1: FileNotFoundError(2, '系統找不到指定的檔案。', None, 2, None)
+  R5 625/1600  last: L|Mbpp/271|S3|high out=528 reason=259 6.97s
+  R5 650/1600  last: L|Mbpp/749|S3|neutral out=213 reason=0 5.69s
+  R5 675/1600  last: L|Mbpp/455|S3|high out=192 reason=0 5.26s
+  R5 700/1600  last: L|Mbpp/780|S3|neutral out=601 reason=325 8.12s
+  R5 725/1600  last: L|Mbpp/445|S3|high out=354 reason=0 5.48s
+  R5 750/1600  last: L|Mbpp/260|S3|neutral out=799 reason=489 9.12s
+  R5 775/1600  last: L|Mbpp/450|S3|high out=150 reason=0 5.14s
+  R5 800/1600  last: L|Mbpp/764|M2|high out=245 reason=0 5.45s
+  R5 825/1600  last: L|Mbpp/271|M2|high out=646 reason=251 7.6s
+  R5 850/1600  last: L|Mbpp/749|M2|high out=907 reason=306 9.76s
+  R5 875/1600  last: L|Mbpp/455|M2|neutral out=279 reason=0 5.7s
+  R5 900/1600  last: L|Mbpp/780|M2|neutral out=742 reason=387 11.43s
+  R5 925/1600  last: L|Mbpp/445|M2|high out=381 reason=0 6.08s
+  R5 950/1600  last: L|Mbpp/260|M2|neutral out=914 reason=420 10.88s
+  R5 975/1600  last: L|Mbpp/450|M2|high out=486 reason=190 7.76s
+  R5 1000/1600  last: L|Mbpp/17|M2|neutral out=353 reason=0 6.72s
+  R5 1025/1600  last: L|Mbpp/271|S4|high out=302 reason=0 6.61s
+  R5 1050/1600  last: L|Mbpp/749|S4|neutral out=195 reason=0 5.94s
+  R5 1075/1600  last: L|Mbpp/455|S4|high out=247 reason=0 5.9s
+  R5 1100/1600  last: L|Mbpp/780|S4|neutral out=485 reason=228 7.6s
+  R5 1125/1600  last: L|Mbpp/445|S4|high out=357 reason=0 6.7s
+  R5 1150/1600  last: L|Mbpp/260|S4|neutral out=646 reason=356 8.48s
+  R5 1175/1600  last: L|Mbpp/450|S4|high out=265 reason=0 6.03s
+  R5 1200/1600  last: L|Mbpp/17|S4|high out=210 reason=0 5.46s
+  R5 1225/1600  last: L|Mbpp/271|M4|high out=407 reason=178 7.24s
+  R5 1250/1600  last: L|Mbpp/749|M4|neutral out=203 reason=0 5.91s
+  R5 1275/1600  last: L|Mbpp/455|M4|high out=193 reason=0 5.6s
+  R5 1300/1600  last: L|Mbpp/780|M4|neutral out=489 reason=258 7.72s
+  R5 1325/1600  last: L|Mbpp/445|M4|high out=264 reason=0 7.45s
+  R5 1350/1600  last: L|Mbpp/260|M4|neutral out=871 reason=385 10.78s
+  R5 1375/1600  last: L|Mbpp/450|M4|high out=168 reason=0 5.34s
+  R5 1400/1600  last: L|Mbpp/17|M4|neutral out=160 reason=0 5.73s
+  R5 1425/1600  last: L|Mbpp/753|M7|neutral out=874 reason=320 10.52s
+  R5 1450/1600  last: L|Mbpp/605|M7|high out=365 reason=0 7.45s
+  R5 1475/1600  last: L|Mbpp/392|M7|neutral out=1109 reason=597 11.54s
+  R5 1500/1600  last: L|Mbpp/780|M7|neutral out=955 reason=286 9.53s
+  R5 1525/1600  last: L|Mbpp/445|M7|high out=739 reason=274 8.42s
+  retry L|Mbpp/456|M7|neutral 1: RuntimeError('claude cli:  \'"C:\\Users\\user\\AppData\\Roaming\\npm\\\\node_modules\\@anthropic-ai\\claude-code\\bin\\claude.exe"\' is not recognized as an internal or external command,
+  retry L|Mbpp/758|M7|high 1: FileNotFoundError(2, '系統找不到指定的檔案。', None, 2, None)
+  R5 1550/1600  last: L|Mbpp/260|M7|neutral out=1042 reason=528 11.0s
+  R5 1575/1600  last: L|Mbpp/450|M7|high out=313 reason=0 6.47s
+  R5 1600/1600  last: L|Mbpp/17|M7|neutral out=933 reason=467 9.75s
+R5 DONE
+[score] 2026-12-06T10:23:24+08:00
+R5: 2400 raw, 800 scored, 1600 to score
+R5: 2 parallel timeouts re-checked serially, 0 passed the limit when run alone
+B DONE 2026-12-06T10:32:39+08:00
+R1: 15600 raw, 13745 scored, 1855 to score
+D DONE 2026-12-06T11:14:53+08:00

@@ -1,0 +1,7 @@
+start 2026-12-06T11:15:15+08:00
+R1: 5800 trials in blocks ['LD', 'LG', 'LH'], 15610 done, 0 to run
+R1 DONE
+[score] 2026-12-06T11:15:20+08:00
+R1: 15612 raw, 15489 scored, 123 to score
+R1: 102 parallel timeouts re-checked serially, 12 passed the limit when run alone
+A DONE 2026-12-06T12:56:48+08:00
