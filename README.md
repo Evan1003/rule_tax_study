@@ -6,6 +6,8 @@ and does following one rule push the model into breaking another (*constraint di
 * Paper (English and Traditional Chinese), AI usage reflection and video materials: `paper/`, `AI_REFLECTION.md`
   and `video/` will be added to this repository after the course submission. This release contains the code,
   data, raw model outputs, scores and pre-registration documents, which reproduce every number of the paper.
+* Conversation log with the AI assistant, from the choice of topic onward (keys, emails and local user names
+  redacted): [`docs/ai_conversation_log.md`](docs/ai_conversation_log.md)
 * Pre-registration: [`docs/research_design.md`](docs/research_design.md) (main design, H1–H6, change log),
   [`docs/followup_design.md`](docs/followup_design.md) (stages 1–7), hashes and times in
   [`docs/prereg_timestamp.txt`](docs/prereg_timestamp.txt)
@@ -150,7 +152,7 @@ from its description.
 ```text
 rule_tax_study/
 ├── .claude/skills/        agent skills (section 5)
-├── docs/                  pre-registration documents, change log, hashes
+├── docs/                  pre-registration documents, change log, hashes, AI conversation log
 ├── src/
 │   ├── rules.py           the 30 rules (English / Traditional Chinese) and their checkers
 │   ├── test_rules.py      checker unit tests
