@@ -30,3 +30,7 @@ data/tasks_he.pkl
 paper/*.fls
 paper/*.fdb_latexmk
 paper/*.xdv
+
+# local build and submission folders
+paper/reflection_build/
+submission/

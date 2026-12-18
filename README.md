@@ -3,6 +3,7 @@
 How many `AGENTS.md`-style project rules can a coding model follow, what do they cost in functional correctness,
 and does following one rule push the model into breaking another (*constraint displacement*)?
 
+* Video summary (5 minutes): https://youtu.be/KJ1a_jL-v4s
 * Paper (English and Traditional Chinese), AI usage reflection and video materials: `paper/`, `AI_REFLECTION.md`
   and `video/` will be added to this repository after the course submission. This release contains the code,
   data, raw model outputs, scores and pre-registration documents, which reproduce every number of the paper.
@@ -129,7 +130,7 @@ The exact commands and order we ran are in the frozen shell scripts `results/log
 
 ## Video slides
 
-`video/slides.pptx` (7 slides) and the narration script `video/逐字稿.md` are for the 5-minute video.
+`video/slides.pptx` (8 slides) and the narration script `video/逐字稿.md` are for the 5-minute video.
 The slides read every number from `paper/generated/numbers.tex`; rebuild them with
 `python video/make_slides.py` (needs `python-pptx`; figures are rendered from `paper/figures/*.pdf` into `video/img/`).
 

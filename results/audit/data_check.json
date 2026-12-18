@@ -17,6 +17,7 @@
    "LF2",
    "LG",
    "LH",
+   "LR",
    "LS",
    "LW",
    "LX",
@@ -24,23 +25,23 @@
    "RV",
    "U"
   ],
-  "designed": 26889,
-  "raw_ok": 26889,
+  "designed": 28489,
+  "raw_ok": 28489,
   "raw_error_rows": 0,
   "raw_ok_duplicates": 0,
   "missing_raw": 0,
   "raw_not_designed": 0,
-  "scored": 26889,
+  "scored": 28489,
   "scored_duplicates": 0,
   "missing_scored": 0,
   "scored_without_raw": 0,
   "empty_reply": 0,
   "no_code_fence": 0,
   "finish_reasons": {
-   "stop": 26889
+   "stop": 28489
   },
   "model_versions": {
-   "gpt-5-mini-2025-08-07": 26889
+   "gpt-5-mini-2025-08-07": 28489
   },
   "crash_signature": 0,
   "per_block": {
@@ -154,6 +155,13 @@
     "unparsable": 0.003,
     "timeout": 0.023,
     "dyn_undeterminable": 0.026,
+    "pass": 0.707
+   },
+   "LR": {
+    "n": 1600,
+    "unparsable": 0.001,
+    "timeout": 0.016,
+    "dyn_undeterminable": 0.019,
     "pass": 0.707
    },
    "LS": {
@@ -593,6 +601,10 @@
    "n": 800,
    "identical_text": 6
   },
+  "R1 LR vs L": {
+   "n": 1600,
+   "identical_text": 10
+  },
   "R2 H rep2 vs A": {
    "n": 100,
    "identical_text": 0
@@ -603,11 +615,6 @@
   }
  },
  "rv_prompt_not_longer": 0,
- "rescore": {
-  "n": 200,
-  "differ": 0,
-  "cases": []
- },
  "flags": [
   "R1 block D: unparsable 0.0, timeout 0.06",
   "R2: missing_raw = 3600",
